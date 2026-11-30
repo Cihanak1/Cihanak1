@@ -1,21 +1,45 @@
-<p align="right"><a href="README.md">TR</a> &nbsp;/&nbsp; <strong>EN</strong></p>
+[Türkçe](README.md) · **English**
 
-<img src="visuals/manual-en.svg" width="100%" alt="A dark terminal manual style nameplate for Cihan Akalın, listing software engineering, Fırat University, and areas of interest.">
+# Cihan Akalın
 
-## About me
+Software engineering student at **Fırat University**. I build static analysis tools that make codebase dependencies easier to understand, and Windows apps with resource use in mind.
 
-I'm Cihan, a software engineering student at Fırat University. I'm interested in how code is organized and in the point where software meets the operating system.
+[LinkedIn](https://www.linkedin.com/in/cihan-akalin/) · [All repositories](https://github.com/Cihanak1?tab=repositories)
 
-I work on making relationships within codebases visible, understanding the impact of changes, and building desktop software with resource use in mind. I share what I try and learn in my public repositories.
+## Selected projects
 
-## Areas of interest
+### [RepoDNA](https://github.com/Cihanak1/RepoDNA)
 
-| Area | Question I keep returning to |
-| :--- | :--- |
-| Static analysis | What can we learn about code without running it? |
-| Developer tools | How can we make a complex repository easier to understand? |
-| Windows desktop | How can an app feel fluid while respecting system resources? |
+Static analysis toolkit that maps repository dependencies and identifies cycles.
 
-## Links
+Python · FastAPI · TypeScript · React · Tree-sitter · [v0.12.0 · Python package and VSIX](https://github.com/Cihanak1/RepoDNA/releases/tag/v0.12.0)
 
-[Repositories](https://github.com/Cihanak1?tab=repositories) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/cihan-akalin/)
+### [NiceWP](https://github.com/Cihanak1/NiceWP)
+
+Wallpaper management and live scenes for Windows 10 and 11.
+
+C# · .NET 10 · WinUI 3 · [v0.0.23 preview · EXE and ZIP](https://github.com/Cihanak1/NiceWP/releases/tag/v0.0.23)
+
+### [algoritma-lab](https://github.com/Cihanak1/algoritma-lab)
+
+Interactive study simulator for a C programming midterm.
+
+TypeScript · React · Vite · Express · Monaco Editor · [Demo](https://algoritma-lab.vercel.app/)
+
+### [YemekhaneIO](https://github.com/Cihanak1/YemekhaneIO)
+
+Web app for browsing the daily campus dining menu.
+
+JavaScript · HTML · CSS · Service Worker · [Demo](https://yemekhane-io.vercel.app/)
+
+### [chatgpt-mcp-bridge](https://github.com/Cihanak1/chatgpt-mcp-bridge)
+
+Connects an MCP client to a browser extension through a local Python process.
+
+Python · FastMCP · JavaScript · Chrome Manifest V3 · WebSocket
+
+### [LectaPdf](https://github.com/Cihanak1/LectaPdf)
+
+Online library for PDF documents.
+
+TypeScript · Next.js · React · Prisma · [Demo](https://lecta-pdf.vercel.app/)
