@@ -48,8 +48,8 @@ Online library for PDF documents.
 
 ## GitHub snapshot
 
-18 public personal repositories · 8 stars
+20 public personal repositories · 8 stars
 
-**Language distribution:** Python 41.5% · C# 27.1% · TypeScript 25.2%
+**Language distribution:** Python 41.2% · C# 27.6% · TypeScript 25.1%
 
-GitHub API snapshot on 7 December 2026. Excludes forks. Languages are ranked by bytes counted by GitHub Linguist.
+GitHub API snapshot on 15 December 2026. Excludes forks. Languages are ranked by bytes counted by GitHub Linguist.

@@ -48,8 +48,8 @@ PDF dosyaları için çevrimiçi kütüphane.
 
 ## GitHub verileri
 
-18 açık kişisel depo · 8 yıldız
+20 açık kişisel depo · 8 yıldız
 
-**Dil dağılımı:** Python 41,5% · C# 27,1% · TypeScript 25,2%
+**Dil dağılımı:** Python 41,2% · C# 27,6% · TypeScript 25,1%
 
-7 Aralık 2026 tarihli GitHub API görünümü. Forklar hariç. Diller GitHub Linguist tarafından sayılan baytlara göre sıralanır.
+15 Aralık 2026 tarihli GitHub API görünümü. Forklar hariç. Diller GitHub Linguist tarafından sayılan baytlara göre sıralanır.
